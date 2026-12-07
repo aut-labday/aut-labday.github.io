@@ -8,10 +8,10 @@ A lightweight bilingual (German default, English toggle) static website for the 
 ## Event information
 
 - Venue: **PWZ3** for talks and plenary sessions; **PWZ1/PWZ2** for posters and monitor presentations; **laboratories 071/073** for demonstrations by arrangement. The workshop uses PWZ1/PWZ2.
-- 09:15–10:15 departmental meeting; 10:15–10:30 break; 10:30–11:00 invited talk by Oliver Heimann; 11:00–11:45 research talks I; 11:45–13:00 lunch; 13:00–13:45 research talks II; 13:45–14:00 coffee break and team formation.
-- **14:00–15:30: AUT Ideenwerkstatt / AUT Ideas Workshop.** Small mixed groups work on actual research questions, technical challenges or possible applications relevant to the participating groups. They consider the potential value, technical feasibility, a possible approach and a first useful next step, then share their ideas. Specific starting topics will be introduced closer to the event, informed by the groups' ongoing work. It is **not** a fictional industrial-customer challenge or a competition.
-- **15:30–15:40:** Break and setup.
-- **15:40–16:30:** Combined poster, screen and demo session, with the online F1-Score-Quiz available in parallel via QR code.
+- 09:15–10:15 departmental meeting; 10:15–10:30 break; 10:30–11:00 invited talk by Oliver Heimann; 11:00–11:45 research talks I; 11:45–12:45 lunch; 12:45–13:30 research talks II; 13:30–13:45 coffee break and team formation.
+- **13:45–15:15: AUT Ideenwerkstatt / AUT Ideas Workshop.** Small mixed groups work on actual research questions, technical challenges or possible applications relevant to the participating groups. They consider the potential value, technical feasibility, a possible approach and a first useful next step, then share their ideas. Specific starting topics will be introduced closer to the event, informed by the groups' ongoing work. It is **not** a fictional industrial-customer challenge or a competition.
+- **15:15–15:30:** Break and setup.
+- **15:30–16:30:** Combined poster, screen and demo session, with the online F1-Score-Quiz available in parallel via QR code.
 - **16:30–17:00:** Break / Christmas preparations.
 - **From 17:00:** Christmas celebration in **room 457**. The Lab Day ends at 16:30.
 - The published schedule is preliminary; timing and room arrangements for the exhibition remain subject to space and demonstrator coordination, and exact workshop topics can be updated.
