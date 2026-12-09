@@ -17,7 +17,7 @@ A lightweight bilingual (German default, English toggle) static website for the 
 - 13:45–14:15 invited talk: **(Miss)Erfolgreich – Lektionen aus 13 Jahren Fraunhofer**, Oliver Heimann.
 - 14:15–14:30 coffee break and team formation.
 - **14:30–16:00: AUT Ideenwerkstatt / AUT Ideas Workshop.** Small mixed groups work on actual research questions, technical challenges or possible applications. They consider potential value, technical feasibility, a possible approach and a useful next step, then share their ideas.
-- 16:00–16:05 transition/setup; **16:05–16:35** poster, screen and demo session II, with the F1-Score-Quiz available in parallel via QR code.
+- 16:00–16:05 transition/setup; **16:05–16:35** poster, screen and demo session II, with the quiz and audience voting available in parallel via QR code.
 - 16:35–17:00 break / Christmas preparations; **17:00** Christmas celebration in **room 457**.
 - Each research talk block lasts 45 minutes. Individual talks have no separately published time slots. The published order can be adjusted as needed.
 - Posters remain displayed throughout the day; contributors may present in either or both sessions.
