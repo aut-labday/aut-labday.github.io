@@ -47,14 +47,15 @@
     .participation-guidance{margin-top:21px;padding:18px 20px;background:var(--soft);border-left:3px solid var(--green);font-size:13px;line-height:1.6;color:#40554d}
     .participation-guidance p{margin:0 0 9px}.participation-guidance p:last-child{margin-bottom:0}
     @media(max-width:650px){.rsvp-panel{padding:20px}.field-row{grid-template-columns:1fr}.choice-row{gap:12px 18px}}
-  </style>
+      .nav .nav-quiz{color:var(--green-dark);font-weight:750;white-space:nowrap}
+    </style>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Zum Inhalt springen</a>
 <header class="header"><div class="container header-inner">
   <a class="wordmark" href="#top" aria-label="AUT Lab Day Homepage"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>AUT LAB DAY <span style="color:var(--green)">2026</span></span></a>
   <div class="header-right">
-    <nav class="nav" aria-label="Hauptnavigation"><a href="#about" data-i18n="navAbout">Überblick</a><a href="#program" data-i18n="navProgram">Programm</a><a href="#challenge" data-i18n="navChallenge">Ideenwerkstatt</a><a href="#instructions" data-i18n="navInstructions">Infos für Beiträge</a></nav>
+    <nav class="nav" aria-label="Hauptnavigation"><a href="#about" data-i18n="navAbout">Überblick</a><a href="#program" data-i18n="navProgram">Programm</a><a href="#challenge" data-i18n="navChallenge">Ideenwerkstatt</a><a href="#instructions" data-i18n="navInstructions">Infos für Beiträge</a><a href="quiz.html" class="nav-quiz" data-i18n="navQuiz">F1-Score-Quiz</a></nav>
     <div class="language" role="group" aria-label="Language / Sprache"><button type="button" class="lang" data-lang="de" aria-pressed="true">DE</button><button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button></div>
   </div>
 </div></header>
@@ -65,7 +66,7 @@
     <p class="tagline" data-i18n="heroTitle">Forschung und Zusammenarbeit in der industriellen Automatisierung.</p>
     <p class="intro" data-i18n="heroIntro">Ein gemeinsamer Forschungstag der Fraunhofer-IPK-Abteilungen OE410/OE420 und des Fachgebiets Industrielle Automatisierungstechnik der TU Berlin. Mit Vorträgen, studentischen Postern und Demos sowie einer Ideenwerkstatt zu konkreten Themen aus unserer Arbeit.</p>
     <div class="meta"><span><i class="dot"></i><strong data-i18n="date">Donnerstag, 10. Dezember 2026</strong></span><span data-i18n="location">PWZ3 (Vorträge) · PWZ1/PWZ2 (Poster &amp; Monitore)</span><span data-i18n="attendance">Für Mitarbeitende und Studierende der beteiligten Gruppen</span></div>
-    <div class="hero-actions"><a class="hero-action primary" href="#program" data-i18n="heroProgram">Programm ansehen</a><a class="hero-action secondary" href="#instructions" data-i18n="heroGuidelines">Infos für Beitragende</a></div>
+    <div class="hero-actions"><a class="hero-action primary" href="#program" data-i18n="heroProgram">Programm ansehen</a><a class="hero-action secondary" href="#instructions" data-i18n="heroGuidelines">Infos für Beitragende</a><a class="hero-action secondary" href="quiz.html" data-i18n="heroQuiz">F1-Score-Quiz</a></div>
     <div class="partners" aria-label="Organisierende Institutionen"><span class="partners-label" data-i18n="withPartners">Mit Beteiligung von</span>
       <a class="partner" href="https://www.ipk.fraunhofer.de/" target="_blank" rel="noopener noreferrer" aria-label="Fraunhofer IPK"><img class="partner-logo fraun" alt="Fraunhofer Logo" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Fraunhofer-logo.svg" onerror="this.hidden=true"><span class="logo-fallback">Fraunhofer</span><span class="partner-sub">IPK</span></a>
       <span class="partner-sep"></span>
@@ -104,6 +105,7 @@
     <p class="note" data-i18n="exhibitionNote">Alle Poster bleiben den ganzen Tag ausgestellt. Beiträge können in einer oder in beiden Sessions präsentiert werden. Labordemos finden nach Absprache statt.</p>
     <div class="quiz-explainer" id="quiz"><h3 data-i18n="quizTitle">F1-Score-Quiz</h3>
       <p data-i18n="quizDescription">Das F1-Score-Quiz testet eure Precision und euren Recall: Wie treffsicher sind eure Antworten, und wie viel ist vom Tag hängen geblieben? Die Teilnahme ist während der zweiten Poster-, Monitor- und Demo-Session online per QR-Code möglich.</p>
+    <a class="hero-action primary" style="margin-top:14px" href="quiz.html" data-i18n="quizOpen">Zum Quiz</a>
     </div>
   </div></section>
   <section id="challenge"><div class="container"><div class="section-head"><span class="section-index">03</span><h2 data-i18n="workshopTitle">AUT Ideenwerkstatt</h2></div>
@@ -159,6 +161,9 @@
   "skip": "Skip to content",
   "navAbout": "Overview",
   "navProgram": "Program",
+  "navQuiz": "F1 Score Quiz",
+  "heroQuiz": "F1 Score Quiz",
+  "quizOpen": "Open quiz",
   "navChallenge": "Ideas Workshop",
   "navInstructions": "Guidelines",
   "eyebrow": "Internal research workshop · Berlin",
