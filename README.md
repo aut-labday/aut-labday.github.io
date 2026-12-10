@@ -13,7 +13,7 @@ A lightweight bilingual (German default, English toggle) static website for the 
 - 10:45–11:30 research talks I: ProKINext Hub (Iryna Shevchenko and Clara Bersch), KiRoPro (Adam Altenbuchner), STARK (Erik Sörqvist), CausaLINK (Clara Bersch), Digitale Prozesskette zur Inspektion (Moritz Chemnitz).
 - 11:30–11:35 transition/setup; 11:35–12:05 poster, screen and demo session I.
 - 12:05–13:00 lunch.
-- 13:00–13:45 research talks II: TAIGER (Niklas Grambow), SteriBot (Paul Koch), Wann ist der Einsatz von KI bei der industriellen Inspektion sinnvoll? (Ferdinand Waßelewsky).
+- 13:00–13:45 research talks II: TAIGER (Niklas Grambow), SteriBot (Paul Koch), From Pixels to Patches (Ferdinand Waßelewsky).
 - 13:45–14:15 invited talk: **(Miss)Erfolgreich – Lektionen aus 13 Jahren Fraunhofer**, Oliver Heimann.
 - 14:15–14:30 coffee break and team formation.
 - **14:30–16:00: AUT Ideenwerkstatt / AUT Ideas Workshop.** Small mixed groups work on actual research questions, technical challenges or possible applications. They consider potential value, technical feasibility, a possible approach and a useful next step, then share their ideas.
